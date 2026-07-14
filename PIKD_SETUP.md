@@ -42,6 +42,8 @@ The default template already includes TypeScript and expo-router. Verify it runs
 ```bash
 npx expo start
 # press i for iOS simulator, or scan the QR with Expo Go on your phone
+# This is an Expo SDK 54 project using expo-router — check whether the router root is app/ or src/app before creating screens.
+# All dependencies must be installed with npx expo install (not plain npm install) so versions match SDK 54, and don't upgrade the Expo SDK.
 ```
 
 ## 2. Install dependencies
